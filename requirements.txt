@@ -1,0 +1,9 @@
+# CPU-only PyTorch (much smaller than the default CUDA build)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.4
+transformers>=4.44,<5
+streamlit>=1.50
+pandas
+numpy
+altair>=5
+scikit-learn
